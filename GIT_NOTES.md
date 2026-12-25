@@ -10,3 +10,6 @@ Use it to choose what goes into the next commit.
 ## git commit -m "message"
 Saves a snapshot of the staged files in the local repo.
 Use it after add, when one small piece of work is done.
+## git push
+Sends my local commits to GitHub.
+Use it after committing, to back up and share my work.
