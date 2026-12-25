@@ -7,3 +7,6 @@ Use it often, especially before add and commit.
 ## git add <file>
 Puts the file's current content into the staging area.
 Use it to choose what goes into the next commit.
+## git commit -m "message"
+Saves a snapshot of the staged files in the local repo.
+Use it after add, when one small piece of work is done.
