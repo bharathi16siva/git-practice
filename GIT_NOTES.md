@@ -13,3 +13,6 @@ Use it after add, when one small piece of work is done.
 ## git push
 Sends my local commits to GitHub.
 Use it after committing, to back up and share my work.
+## git pull
+Brings new commits from GitHub and merges them into my branch.
+Use it before starting work, to get the latest changes.
